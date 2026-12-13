@@ -1,0 +1,5 @@
+seen-jobs.json
+*.muse-github-snapshot-sync.json
+.env
+credentials*
+*secret*

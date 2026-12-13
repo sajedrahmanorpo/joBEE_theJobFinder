@@ -1,0 +1,35 @@
+{
+  "name": "joBEE",
+  "schedule": {
+    "days": ["Sunday", "Wednesday"],
+    "time_window": "09:00-10:00",
+    "timezone": "Asia/Dhaka"
+  },
+  "email": {
+    "from": "sender@example.com",
+    "to": "recipient@example.com",
+    "language": "bn",
+    "style": "professional, minimal, no emojis"
+  },
+  "profile": {
+    "role": "CSE student",
+    "skills": ["Android", "Kotlin", "Jetpack Compose", "SQL"],
+    "location": "Rangpur, Bangladesh"
+  },
+  "rules": {
+    "suggested_starting_salary_bdt_min": 40000,
+    "include_all_applicable_posts": true,
+    "non_suggested_format": "one-liner with official link below",
+    "verified_sources_only": true,
+    "no_email_when_nothing_new": true,
+    "closing_soon_reminder_days": 3
+  },
+  "sources": [
+    "https://bdjobs.com/h/jobs?requestType=government",
+    "https://alljobs.teletalk.com.bd/",
+    "https://www.bpsc.gov.bd/",
+    "https://bpsc.teletalk.com.bd/",
+    "https://erecruitment.bb.org.bd/",
+    "https://erecruitment.bcc.gov.bd/"
+  ]
+}
