@@ -57,6 +57,19 @@ Subject: `joBEE: IT সরকারি চাকরি — <N>টি বিজ�
 
 A real sample is in [`examples/sample-email.txt`](examples/sample-email.txt).
 
+## Tech stack
+
+- **Python** — core rules in [`src/jobee.py`](src/jobee.py): ৳40k+ suggestion rule, eligibility labels, deduplication keys, and the minimal Bangla email formatter. Tests in [`tests/test_jobee.py`](tests/test_jobee.py).
+- **Scheduled AI agent** — the live twice-weekly run follows [`agent/INSTRUCTIONS.md`](agent/INSTRUCTIONS.md) and verifies circulars on official sources.
+- **Gmail** — one minimal Bangla email per run, only when there is something new.
+- **Markdown / JSON / SVG** — documentation, configuration, and the joBEE avatar.
+
+Run the tests:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 ## Configuration
 
 Copy [`config/jobee.example.json`](config/jobee.example.json) and fill in your own sender/recipient emails, schedule, and salary threshold. **Never commit real credentials, tokens, or private email state to this repo.**
