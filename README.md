@@ -1,6 +1,22 @@
-# joBEE
+<p align="center">
+  <img src="assets/jobee-avatar.svg" alt="joBEE" width="160">
+</p>
 
-![joBEE avatar](assets/jobee-avatar.svg)
+<h1 align="center">joBEE</h1>
+
+<p align="center">
+  <strong>IT government job alerts for a CSE student in Bangladesh</strong><br>
+  Verified circulars · Professional Bangla email · Twice a week
+</p>
+
+<p align="center">
+  <a href="docs/GUIDE-BN.md">Bangla Guide</a> ·
+  <a href="docs/HOW-IT-WORKS.md">How It Works</a> ·
+  <a href="agent/INSTRUCTIONS.md">Agent Instructions</a> ·
+  <a href="examples/sample-email.txt">Sample Email</a>
+</p>
+
+---
 
 **joBEE** is a twice-weekly AI job-alert agent for a CSE student in Bangladesh. It finds IT-related government job circulars from verified sources, identifies which posts the student can apply for, suggests only the posts starting around **৳40,000–50,000+**, and emails everything else as one-liners with links — in professional, minimal Bangla, with no emojis.
 
